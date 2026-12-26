@@ -1169,3 +1169,8 @@ date,area,uk_7d,uk_30d,ym_7d,ym_30d,primary_query,sources_used,notes
 2026-12-25,FPGA / RTL,11,172,5,17,FPGA engineer (cfwd),all_sources_blocked,"Stats cfwd Dec24. EGRESS_BLOCKED (indeed/reed ENOTFOUND). PICK: 0 verified. SANITY CHECK FAILURE."
 2026-12-25,DSP,29,754,2,20,digital signal processing (fallback cfwd),all_sources_blocked,"Stats cfwd Dec24. EGRESS_BLOCKED (indeed/reed ENOTFOUND). PICK: 0 verified. SANITY CHECK FAILURE."
 2026-12-25,Electronics Engineer,144,2000,7,417,electronics engineer (cfwd),all_sources_blocked,"Stats cfwd Dec24. EGRESS_BLOCKED (indeed/reed ENOTFOUND). PICK: 0 verified. SANITY CHECK FAILURE."
+2026-12-26,Agentic AI / LLM,200,202,8,80,AI engineer (fallback cfwd),all_sources_blocked,"Stats cfwd Dec25. EGRESS_BLOCKED (indeed/reed ENOTFOUND). PICK: 0 verified. SANITY CHECK FAILURE."
+2026-12-26,HW / Power / SI / PI,9,198,1,8,signal integrity (fallback cfwd),all_sources_blocked,"Stats cfwd Dec25. EGRESS_BLOCKED (indeed/reed ENOTFOUND). PICK: 0 verified. SANITY CHECK FAILURE."
+2026-12-26,FPGA / RTL,11,172,5,17,FPGA engineer (cfwd),all_sources_blocked,"Stats cfwd Dec25. EGRESS_BLOCKED (indeed/reed ENOTFOUND). PICK: 0 verified. SANITY CHECK FAILURE."
+2026-12-26,DSP,29,754,2,20,digital signal processing (fallback cfwd),all_sources_blocked,"Stats cfwd Dec25. EGRESS_BLOCKED (indeed/reed ENOTFOUND). PICK: 0 verified. SANITY CHECK FAILURE."
+2026-12-26,Electronics Engineer,144,2000,7,417,electronics engineer (cfwd),all_sources_blocked,"Stats cfwd Dec25. EGRESS_BLOCKED (indeed/reed ENOTFOUND). PICK: 0 verified. SANITY CHECK FAILURE."
